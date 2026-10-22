@@ -11,7 +11,7 @@
  *   2. Generation is asynchronous. Polling too eagerly wastes calls; giving up
  *      too early makes a normal slow render look like a failure (some models
  *      have a long tail past 5 minutes).
- *   3. Result URLs expire after 30 days, so "just hand back the link" quietly
+ *   3. Result URLs expire after 7 days, so "just hand back the link" quietly
  *      produces dead links later.
  */
 
@@ -80,7 +80,7 @@ API key (first one found wins)
   Get a key at ${CONSOLE_URL}
 
 Notes
-  Result URLs expire after 30 days — use --out if you need the file.
+  Result URLs expire after 7 days — use --out if you need the file.
   Failed generations are never charged.
 `)
 }
@@ -404,7 +404,7 @@ async function main() {
       for (const u of result.urls) console.log(`  ${u}`)
     }
     if (saved) console.log(`  saved → ${saved.path} (${(saved.bytes / 1024).toFixed(0)} KB)`)
-    console.log('  note: these URLs expire after 30 days.')
+    console.log('  note: these URLs expire after 7 days.')
   }
 }
 
