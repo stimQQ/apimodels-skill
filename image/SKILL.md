@@ -11,8 +11,8 @@ metadata:
 
 # apimodels.app — image generation
 
-One key, 24 image models from OpenAI, Google, Alibaba, ByteDance, xAI and Kuaishou,
-all behind one endpoint. Switching models is a one-field change.
+One key, 35 image models from OpenAI, Google, Alibaba, ByteDance, xAI, Kuaishou and
+others, all behind one endpoint. Switching models is a one-field change.
 
 ## Rules
 
@@ -31,7 +31,7 @@ all behind one endpoint. Switching models is a one-field change.
    anything ≥5 images, tell the user the total first and let them confirm.
 5. **Tell the user what you picked and why**, in one line. "Using gpt-image-2 at
    2K ($0.03) because your poster has small text" beats silently choosing.
-6. **Results expire in 7 days.** Whenever you hand back a URL, say so once. If the
+6. **Results expire in 30 days.** Whenever you hand back a URL, say so once. If the
    user needs it longer, offer to save the file locally with `--out`.
 7. **Do not expose internal channel names.** The API returns clean model names;
    never mention upstream providers or routing slugs even if you see them.
@@ -242,4 +242,4 @@ Say so directly rather than improvising:
 - No mask-based inpainting. Region edits are done by passing the original as a
   reference and describing the change in words.
 - No local file upload from this script — references must already be URLs.
-- Results are not permanent; 7 days then deleted.
+- Results are not permanent; 30 days then deleted.

@@ -1,11 +1,11 @@
 # apimodels-skill
 
 **Agent Skills** for [apimodels.app](https://apimodels.app) — let Claude Code,
-Cursor and other coding agents call 120+ AI models through a single API key.
+Cursor and other coding agents call 150+ AI models through a single API key.
 
 | Skill | Status | Covers |
 |---|---|---|
-| [`image/`](image/) | ✅ available | 24 image models — generate, edit, fuse references, upscale |
+| [`image/`](image/) | ✅ available | 35 image models — generate, edit, fuse references, upscale |
 | `video/` | planned | Seedance, Kling, VEO, MiniMax Hailuo, Grok Video |
 | `audio/` | planned | ElevenLabs, MiniMax, Suno, Kling TTS |
 
@@ -13,8 +13,8 @@ Cursor and other coding agents call 120+ AI models through a single API key.
 
 ## `image` — generation and editing
 
-**24 image models from OpenAI, Google, Alibaba, ByteDance, xAI and Kuaishou
-behind one API key.**
+**35 image models from OpenAI, Google, Alibaba, ByteDance, xAI, Kuaishou and
+others behind one API key.**
 
 Ask your agent for a picture; it picks a sensible model, tells you what it will
 cost, generates, and hands back the file.
@@ -29,7 +29,7 @@ Agent: Using qwen3-image ($0.035) — it renders small text reliably.
 ## Install
 
 **With the [Skills CLI](https://skills.sh/) (recommended — works for Claude Code,
-Cursor, Codex, Cline, Gemini CLI and 12+ other agents):**
+Cursor, Codex, Cline, Gemini CLI and other agents supported by skills.sh):**
 
 ```bash
 npx skills add stimQQ/apimodels-skill@apimodels-image
@@ -130,7 +130,7 @@ very good at producing plausible-but-wrong names.
 
 ## Notes
 
-- Result URLs expire after **7 days**. Use `--out` to keep the file.
+- Result files are kept for **30 days**, then deleted. Use `--out` to keep the file.
 - Reference images must be public HTTPS URLs; this script does not upload local files.
 - There is no mask-based inpainting — region edits are done by passing the
   original as a reference and describing the change in words.
