@@ -11,8 +11,8 @@ metadata:
 
 # apimodels.app — image generation
 
-One key, 24 image models from OpenAI, Google, Alibaba, ByteDance, xAI and Kuaishou,
-all behind one endpoint. Switching models is a one-field change.
+One key, 33 image models from OpenAI, Google, Alibaba, ByteDance, xAI, Kuaishou and
+others, all behind one endpoint. Switching models is a one-field change.
 
 ## Rules
 
@@ -31,7 +31,7 @@ all behind one endpoint. Switching models is a one-field change.
    anything ≥5 images, tell the user the total first and let them confirm.
 5. **Tell the user what you picked and why**, in one line. "Using gpt-image-2 at
    2K ($0.03) because your poster has small text" beats silently choosing.
-6. **Results expire in 7 days.** Whenever you hand back a URL, say so once. If the
+6. **Results expire in 30 days.** Whenever you hand back a URL, say so once. If the
    user needs it longer, offer to save the file locally with `--out`.
 7. **Do not expose internal channel names.** The API returns clean model names;
    never mention upstream providers or routing slugs even if you see them.
@@ -145,7 +145,6 @@ candidates with prices and let them choose.
 | Cheapest usable draft | `sparkpix-image` ($0.008) or `gpt-image-2-lite` ($0.01, ~1.5 MP) | For iterating before a final render |
 | Newest OpenAI image model, fast | `gpt-image-2.5-flare` | Price = resolution x quality ($0.008 1K-low … $0.30 4K-max); default medium. Pass `--quality` to pick the tier |
 | Newest OpenAI image model, max precision | `gpt-image-2.5-sunburst` | Same price grid as Flare, ~1.6x slower, default high. For hero shots, packaging, print |
-| Grok look, cheap | `grok-4.2-image` ($0.0075) | Budget tier of Grok Imagine Image |
 | Grok Imagine newest | `grok-imagine-image-2.0` ($0.03–$0.06) | 1K/2K; `--quality low` or `medium` picks the price |
 | **Text-heavy layout** — poster, menu, infographic, UI mock | `qwen3-image` | 10px small text, 12 languages, 20+ fonts; 1K and 2K same price |
 | Same, but photoreal detail matters | `qwen3-image-pro` | Slower (median 121s, 10% over 324s) — allow 8 minutes |
@@ -162,7 +161,6 @@ candidates with prices and let them choose.
 | Edit / restyle an existing image | any model above + `--image <url>` | Passing a reference switches the same model to edit mode |
 | Fuse several references | `gpt-image-2` (up to 16) or `kling-multi-image` | |
 | Enlarge / upscale a photo | `real-esrgan` ($0.004) | Pure upscaler, not a generator |
-| Extend/outpaint a photo's canvas | `kling-expand` | |
 
 **When the user has no preference and the prompt has no text in the image:**
 default to `gpt-image-2`. It is the safest all-rounder here.
@@ -242,4 +240,4 @@ Say so directly rather than improvising:
 - No mask-based inpainting. Region edits are done by passing the original as a
   reference and describing the change in words.
 - No local file upload from this script — references must already be URLs.
-- Results are not permanent; 7 days then deleted.
+- Results are not permanent; 30 days then deleted.

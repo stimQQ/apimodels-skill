@@ -2,7 +2,7 @@
   "_comment": "Auto-generated from apimodels.app. Do not hand-edit — run scripts/build_catalog.mjs.",
   "generated_from": "apimodels-nextjs IMAGE_MODEL_MAP + models.ts, cross-checked against live DB isActive",
   "endpoint": "https://api.apimodels.app/v1/images/generations",
-  "count": 35,
+  "count": 34,
   "models": [
     {
       "model": "doubao-seedream-4-5-251128",
@@ -256,18 +256,6 @@
       "note": "OpenAI GPT Image 2.5, precision tier (about 1.6x slower than Flare). Same price grid as Flare; default quality high. For hero shots, packaging, print, material detail."
     },
     {
-      "model": "grok-4.2-image",
-      "name": "Grok 4.2 Image",
-      "price": "$0.0075",
-      "pricing": {
-        "per image": 0.0075
-      },
-      "docs": "https://apimodels.app/docs/image",
-      "page": "https://apimodels.app/models/grok-4.2-image",
-      "requires_image": false,
-      "note": "Budget tier of Grok Imagine Image — same model, a quarter of the price of grok-imagine-image."
-    },
-    {
       "model": "grok-imagine-image",
       "name": "Grok Imagine Image",
       "price": "$0.03",
@@ -304,17 +292,6 @@
       "docs": "https://apimodels.app/docs/image",
       "page": "https://apimodels.app/models/grok-imagine-image-pro",
       "requires_image": false
-    },
-    {
-      "model": "kling-expand",
-      "name": "Kling Expand",
-      "price": null,
-      "pricing": {
-        "1K": 0.023
-      },
-      "docs": "https://apimodels.app/docs/image",
-      "page": "https://apimodels.app/models/kling-expand",
-      "requires_image": true
     },
     {
       "model": "kling-image-o1",
