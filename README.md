@@ -1,7 +1,9 @@
 # apimodels-skill
 
+> **December 2026 Update (`190+` Models + Creator MCP Studio):** Non-coding creators and coding agents can now also connect zero-code via **Creator MCP Studio** ([apimodels.app/mcp](https://apimodels.app/mcp) · `https://api.apimodels.app/mcp`, `npx -y apimodels-mcp install`) with `25` multimodal tools, `5` director prompts, and permanent cloud character & voice assets (`save_creator_asset`), covering **HappyWan (Alibaba Wan 4.0, 2–45s video, 10% off official `$0.045/s+` until Dec 14)**, **Nano Banana 3 (`0.5K–8K` transparent RGBA PNG & 3–6 layer split from `$0.02/img`)**, **Seed Audio 1.5 (30-language video dubbing)**, **Unlimited-OCR-2 (`$0.001/page`)**, and **Unlimited-SVG (`$0.01/img`)**.
+
 **Agent Skills** for [apimodels.app](https://apimodels.app) — let Claude Code,
-Cursor and other coding agents call 150+ AI models through a single API key.
+Cursor and other coding agents call 190+ AI models through a single API key.
 
 | Skill | Status | Covers |
 |---|---|---|
